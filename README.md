@@ -472,7 +472,7 @@ The Project Navigator solves directory chaos by deploying an on-premises web and
 
 It pairs a <b>PHP/Apache web interface</b> for instant user query retrieval with an autonomous <b>C# background worker (Enola)</b> to ensure real-time concurrency and lock recovery.
 
-This centralised environment allows project records to be located in seconds—eliminating manual directory navigation, reducing search time, and improving access to construction knowledge.
+This centralised environment allows project records to be located in seconds eliminating manual directory navigation, reducing search time, and improving access to construction knowledge.
 
 The platform provides a shared catalogue of project information across the organisation, enabling AEC teams to:
 
