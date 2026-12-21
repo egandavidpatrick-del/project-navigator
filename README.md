@@ -110,7 +110,7 @@ Navigator uses pessimistic record locking to prevent conflicting edits or delete
 
 ## 🏗 Software Design Philosophy
 
-> **No AI. No fluff. Just engineering.**
+> **No AI. No ML No Internet No fluff. Just engineering.**
 
 Project Navigator & Enola are built like the structures I trust — with reinforced concrete and steel. What that means for your company's workflow:
 
