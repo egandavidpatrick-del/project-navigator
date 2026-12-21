@@ -235,7 +235,7 @@ This repository includes:
 - Primary/Backup Failover — Enola maintains lock-recovery availability.
 - Authentication & Authorisation — Account and role-based access control.
 - Administration Portal — Manage users, permissions and system data.
-- Account Recovery — Email-assisted password recovery.
+- Account Recovery — Email-assisted password, username and email recovery.
 - Audit/Operational Logging — Records important system/service activity.
 - On-Premises Deployment — Runs within the organisation's existing infrastructure.
 
