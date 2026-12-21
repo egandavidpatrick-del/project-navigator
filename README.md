@@ -132,7 +132,7 @@ The Project Navigator Platform was originally developed for the AEC (Architectur
 
 ## BIM ISO 19650 Directory Structure
 
-The project and directory shown below are fictitious. No client data is displayed.
+The project shown below are fictitious. No client data is displayed.
 
 ```text
 P:\2017 Projects
