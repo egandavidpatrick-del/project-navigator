@@ -389,50 +389,50 @@ For a full breakdown of Enola and associated visible/hidden log files and PID na
 <h3>New User Registration & Login</h3>
 
 <p align="left">
-  <img src="./images/project-navigator/image7.gif" width="49%">
-  <img src="./images/project-navigator/image10.gif" width="49%">
+  <img src="./images/project-navigator/image7.gif" alt="New User Registration" width="49%">
+  <img src="./images/project-navigator/image10.gif" alt="Login" width="49%">
 </p>
 
 <h3>Account Recovery Email Retrieval & Username Retrieval</h3>
 
 <p align="left">
-  <img src="./images/project-navigator/image11.gif" width="49%">
-  <img src="./images/project-navigator/image12.gif" width="49%">
+  <img src="./images/project-navigator/image11.gif" alt="Account Recovery Email Retrieval" width="49%">
+  <img src="./images/project-navigator/image12.gif" alt="Username Retrieval" width="49%">
 </p>
 
 <h3>Account Recovery Reset Password & Change Password</h3>
 
 <p align="left">
-  <img src="./images/project-navigator/image13.gif" width="49%">
-  <img src="./images/project-navigator/image14.gif" width="49%">
+  <img src="./images/project-navigator/image13.gif" alt="Account Recovery Reset Password" width="49%">
+  <img src="./images/project-navigator/image14.gif" alt="Change Password" width="49%">
 </p>
 
 
 <h3>Search all Projects & Search Projects to Modify</h3>
 
 <p align="left">
-  <img src="./images/project-navigator/image2.gif" width="49%">
-  <img src="./images/project-navigator/image3.gif" width="49%">
+  <img src="./images/project-navigator/image2.gif" alt="Search all Projects" width="49%">
+  <img src="./images/project-navigator/image3.gif" alt="Search Projects to Modify" width="49%">
 </p>
 
 <h3>Edit MyProfile or Create a New Entry</h3>
 
 <p align="left">
-<img src="./images/project-navigator/image4.gif" width="49%">
-<img src="./images/project-navigator/image5.gif" width="49%">
+<img src="./images/project-navigator/image4.gif" alt="Edit MyProfile" width="49%">
+<img src="./images/project-navigator/image5.gif" alt="Create a New Entry" width="49%">
 </p>
 
 <h3>Search Users to Modify Access Privileges & Grant/Revoke User Privileges</h3>
 <p align="left">
-<img src="./images/project-navigator/image6.gif" width="49%">
-<img src="./images/project-navigator/image15.gif" width="49%">
+<img src="./images/project-navigator/image6.gif" alt="Search Users to Modify Access Privileges" width="49%">
+<img src="./images/project-navigator/image15.gif" alt="Grant/Revoke User Privileges" width="49%">
 </p>
 
 <h3>Project in use Notification & User account in use Notification</h3>
 
 <p align="left">
-  <img src="./images/project-navigator/image8.gif" width="49%">
-  <img src="./images/project-navigator/image9.gif" width="49%">
+  <img src="./images/project-navigator/image8.gif" alt="Project in use Notification" width="49%">
+  <img src="./images/project-navigator/image9.gif" alt="User account in use Notification" width="49%">
 </p>
 💡 **Tip:** Click the image for the full-size version.
 
@@ -441,23 +441,23 @@ For a full breakdown of Enola and associated visible/hidden log files and PID na
 <h3>Enola :- Server is running & Enola :- Server is stopped</h3>
 
 <p align="left">
-  <img src="./images/enola-server/image1.png" width="49%">
-  <img src="./images/enola-server/image2.png" width="49%">
+  <img src="./images/enola-server/image1.png" alt="Enola :- Server is running & Enola" width="49%">
+  <img src="./images/enola-server/image2.png" alt="Enola :- Server is stopped" width="49%">
 </p>
 
 
 <h3>Enola :- About & Enola :- Server is running</h3>
 
 <p align="left">
-  <img src="./images/enola-server/image3.png" width="49%">
-  <img src="./images/enola-server/image4.png" width="49%">
+  <img src="./images/enola-server/image3.png" alt="Enola :- About & Enola" width="49%">
+  <img src="./images/enola-server/image4.png" alt="Enola :- Server is running" width="49%">
 </p>
 
 <h3>Enola :- Server is stopped & Enola :- Only one enola client instance allowed to run</h3>
 
 <p align="left">
-  <img src="./images/enola-server/image5.png" width="49%">
-  <img src="./images/enola-server/image6.png" width="49%">
+  <img src="./images/enola-server/image5.png" alt="Enola :- Server is stopped" width="49%">
+  <img src="./images/enola-server/image6.png" alt="Enola :- Only one enola client instance allowed to run" width="49%">
 </p>
 💡 **Tip:** Click the image for the full-size version.
 
