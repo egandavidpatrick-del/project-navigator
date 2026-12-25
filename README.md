@@ -103,7 +103,7 @@ Navigator uses pessimistic record locking to prevent conflicting edits or delete
 | 🌐 [Platform Overview](#platform-overview) | ✨ [Key Features](#key-features) | 📦 [Contents](#repository-contents) | 📊 [Results](#results) |
 | 📁 [Directory Structure](#typical-engineering-project-directory-structure) | 🛠️ [Tech Stack](#tech-stack) | 📚 [Documentation](#documentation) | 🚦 [Project Status](#project-status) |
 | 💡 [Solution](#solution) | 🏗️ [Enola Architecture](#enola-architecture) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 👤 [Author](#author) |
-| 👥 [Who Is It For](#who-is-it-for) | ⚙️ [Infrastructure](#operational-infrastructure) | 🔴 [Live Demo](#live-demo) | |
+| 👥 [Who Is It For](#who-is-it-for) | ⚙️ [System Prerequisites & Hardware](#operational-infrastructure) | 🔴 [Live Demo](#live-demo) | |
 | 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows) | | | |
 
 ---
@@ -523,7 +523,7 @@ Compared to traditional manual workflows, this system provides distinct advantag
 ---
 [Back to top](#enterprise-project)
 <a id="operational-infrastructure"></a>
-## ⚙️ Operational Infrastructure
+## ⚙️ System Prerequisites & Hardware
 
 **Development and Test Environment**
 
