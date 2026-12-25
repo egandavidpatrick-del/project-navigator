@@ -333,7 +333,7 @@ Primary Unlocker mechanism: Only one instance holds unlock rights for projects a
 
 ## 🛠 Setup & Removal
 
-* **Install:** Run `setup.exe` with administrator rights, keep the default `C:\Program Files\Enola\` Program Files folder, and enable access for all users.
+* **Install:** Run `setup.exe` with administrator rights, keep the default `C:\Program Files\Enola\` folder, and enable access for all users.
 * **Remove:** Uninstall the tool through Windows Control Panel under Programs and Features.
 
 ---
