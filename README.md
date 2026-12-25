@@ -331,6 +331,11 @@ Asynchronous background server responsible for:
   
 Primary Unlocker mechanism: Only one instance holds unlock rights for projects and user_accounts tables at a time. The Enola Visible Client App holds Primary Unlocker during active use. On client shutdown or stopping the client server, the Enola Hidden Service App automatically takes over. Enola never misses a beat. When the file server boots up the Enola Hidden Service App by default it is the Primary Unlocker.
 
+## 🛠 Setup & Removal
+
+* **Install:** Run `setup.exe` with administrator rights, keep the default `C:\Program Files\Enola\` Program Files folder, and enable access for all users.
+* **Remove:** Uninstall the tool through Windows Control Panel under Programs and Features.
+
 ---
 ## Enola: Self-Healing Stale Locks Automatic Recovery — No IT Intervention Required
 ```text
