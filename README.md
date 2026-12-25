@@ -511,7 +511,7 @@ Designed for AEC organisations managing multi-user engineering workflows involvi
 
 Traditional AEC workflows rely on engineers manually clicking through nested, labyrinthine directory structures on local network drives (e.g., P:\2026 Projects\...) to find historical drawings or project data. This process is slow, isolated, prone to human error, and creates systemic collaboration bottlenecks.
 
-<b>Project Navigator replaces this manual browsing model with an instant, database-backed directory catalog.</b> Instead of relying on disconnected paths, emails, and local spreadsheets, all stakeholders operate from a unified, platform that retains structural consistency without altering the physical files on disk.
+<b>Project Navigator replaces this manual browsing model with an instant, database-backed directory catalog.</b> Instead of relying on disconnected paths, emails, and local spreadsheets, all stakeholders operate from a unified platform that retains structural consistency without altering the physical files on disk.
 
 Compared to traditional manual workflows, this system provides distinct advantages:
 
