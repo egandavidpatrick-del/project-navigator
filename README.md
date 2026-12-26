@@ -98,13 +98,15 @@ Navigator uses pessimistic record locking to prevent conflicting edits or delete
 
 ## 📑 Table of Contents
 
-| 📖 Overview | 🛠️ Technical | 📚 Resources | 📈 About |
+
+| 📖 Overview | 📚 Resources | 🛠️ Technical | 📈 About |
 |:-----------:|:------------:|:------------:|:----------:|
-| 🌐 [Platform Overview](#platform-overview) | ✨ [Key Features](#key-features) | 📦 [Contents](#repository-contents) | 📊 [Results](#results) |
-| 📁 [Directory Structure](#typical-engineering-project-directory-structure) | 🛠️ [Tech Stack](#tech-stack) | 📚 [Documentation](#documentation) | 🚦 [Project Status](#project-status) |
-| 💡 [Solution](#solution) | 🏗️ [Enola Architecture](#enola-architecture) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 👤 [Author](#author) |
-| 👥 [Who Is It For](#who-is-it-for) | ⚙️ [System Prerequisites & Hardware](#operational-infrastructure) | 🔴 [Live Demo](#live-demo) | |
+| 🌐 [Platform Overview](#platform-overview) | 🔴 [Live Demo](#live-demo) | ✨ [Key Features](#key-features) | 📊 [Results](#results) |
+| 📁 [Directory Structure](#typical-engineering-project-directory-structure) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 🏗️ [Enola Architecture](#enola-architecture) | 🚦 [Project Status](#project-status) |
+| 💡 [Solution](#solution) | 📦 [Contents](#repository-contents) | 🛠️ [Tech Stack](#tech-stack) | 👤 [Author](#author) |
+| 👥 [Who Is It For](#who-is-it-for) | 📚 [Documentation](#documentation) | ⚙️ [System Prerequisites & Hardware](#operational-infrastructure) | |
 | 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows) | | | |
+
 
 ---
 
