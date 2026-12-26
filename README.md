@@ -132,7 +132,7 @@ The Project Navigator Platform was originally developed for the AEC (Architectur
 [Back to top](#enterprise-project)
 <a id="typical-engineering-project-directory-structure"></a>
 
-## BIM ISO 19650 Directory Structure as supported by Project Navigator
+## 📁 BIM ISO 19650 Directory Structure as supported by Project Navigator
 
 The project shown below is fictitious. No client data is displayed.
 
