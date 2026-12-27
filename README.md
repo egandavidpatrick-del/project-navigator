@@ -331,7 +331,7 @@ Asynchronous background server responsible for:
 - Operational logging: Service-level events and errors
 - Automated health monitoring: Backend diagnostics
   
-Primary Unlocker mechanism: Only one instance holds unlock rights for projects and user_accounts tables at a time. The Enola Visible Client App holds Primary Unlocker during active use. On client shutdown or stopping the client server, the Enola Hidden Service App automatically takes over. Enola never misses a beat. When the file server boots up the Enola Hidden Service App by default it is the Primary Unlocker.
+Primary Unlocker mechanism: Only one instance holds unlock rights for projects and user_accounts tables at a time. The Enola Visible Client App holds Primary Unlocker during active use. On client shutdown or stopping the client server, the Enola Hidden Service App automatically takes over. Enola as ever never misses a beat. When the file server boots up the Enola Hidden Service App by default it is the Primary Unlocker.
 
 ### Setup & Removal
 
