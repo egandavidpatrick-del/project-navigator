@@ -96,7 +96,7 @@ Navigator uses pessimistic record locking to prevent conflicting edits or delete
 
 ## Where did Enola come from?
 
-The name Enola carries a personal origin from Arizona in the American Southwest. In Navajo tradition, Enola a name given to a baby girl—associated with the magnolia, a symbol of quiet strength, resilience, and enduring grace.
+The name Enola carries a personal origin from Arizona in the American Southwest. In Navajo tradition, Enola a name given to a baby girl associated with the magnolia, a symbol of quiet strength, resilience, and enduring grace.
 That meaning sits at the heart of this architecture: software designed not for noise or complexity, but for calm, resilient, and steady execution under load.
 
 ---
