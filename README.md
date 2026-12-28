@@ -119,7 +119,7 @@ That meaning sits at the heart of this architecture: software designed not for n
 
 ## 🏗 Software Design Philosophy
 
-> **No AI. No ML. No Internet. No fluff. Just engineering.**
+> **No AI. No ML. No Cloud. No Internet. No fluff. Just engineering.**
 
 Project Navigator & Enola are built like the structures I trust — with reinforced concrete and steel. What that means for your company's workflow:
 
