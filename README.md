@@ -121,7 +121,7 @@ That meaning sits at the heart of this architecture: software designed not for n
 
 > **No AI. No ML. No Cloud. No Internet. No fluff. Just engineering.**
 
-Project Navigator & Enola are built like the structures I trust — with reinforced concrete and steel. What that means for your company's workflow:
+Project Navigator & Enola are built like the structures I trust with reinforced concrete and steel. What that means for your company's workflow:
 
 * **Predictable:** It does exactly what you expect, every single time you run it.
 * **Dependable:** Zero "calls home." No hidden telemetry, and no random updates breaking your pipeline.
